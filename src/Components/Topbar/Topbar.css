@@ -1,0 +1,54 @@
+nav
+{
+  height: 70px;
+   
+}
+.navbar
+{
+   position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+}
+.navbar-collapse
+{
+  z-index: 9999999;
+}
+.search-form input
+{
+  border-radius: 20px;
+}
+.search-form::before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;            
+  content: "\f002";         
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;           
+  color: black;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: flex;               
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;         
+}
+nav img
+{
+  width: 50px;
+  height: 50px;
+}
+.icons .icon span
+{
+  font-size: 10px;
+  top: -10px;
+  right: -14px;
+}
+@media (min-width:992px) {
+  nav .icons
+{
+  width: 20% !important;
+}
+}

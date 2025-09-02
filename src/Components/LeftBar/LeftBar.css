@@ -1,0 +1,31 @@
+.leftBar
+{
+    height:calc(100vh - 70px);
+    overflow-y:scroll ;
+}
+.leftBar-Wrapper hr
+{
+    height: 2px;
+}
+.leftBar-Wrapper button
+{
+border-radius: 5px;
+background-color: rgb(170, 176, 181);
+}
+.leftBar-Wrapper img
+{
+    width: 50px;
+    height: 50px;
+}
+::-webkit-scrollbar
+{
+    width: 5px;
+}
+::-webkit-scrollbar-track
+{
+    background-color: #f1f1f1;
+}
+::-webkit-scrollbar-thumb
+{
+    background-color: rgb(190, 188, 188);
+}
